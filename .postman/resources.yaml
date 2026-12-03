@@ -1,0 +1,11 @@
+# Use this workspace to collaborate
+workspace:
+  id: 8eeb65cd-ff0b-4a8f-8cff-92319de7c8ad
+
+localResources:
+  specs:
+    - ../docs/openapi.json
+
+cloudResources:
+  collections:
+    ../postman/collections/Hospital Registry API v1: f4e5102d-8dd4-4d27-a387-766f2edf5ed7

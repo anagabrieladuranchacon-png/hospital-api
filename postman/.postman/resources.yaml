@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: 8eeb65cd-ff0b-4a8f-8cff-92319de7c8ad
+
+localResources:
+  collections:
+    - ../hospital-api.postman_collection.json
